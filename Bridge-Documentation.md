@@ -1,1 +1,0 @@
-This is the online documentation for the Bridge application.
